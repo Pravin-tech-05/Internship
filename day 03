@@ -1,0 +1,85 @@
+print("My Third Day of Python Internship Practice")
+
+
+# 1. Exception Handling
+
+try:
+    number = int(input("Enter a number: "))
+    print("Number:", number)
+
+except ValueError:
+    print("Invalid input! Enter a number.")
+
+
+# 2. Modules and Libraries
+
+import math
+import random
+
+print("Square Root:", math.sqrt(64))
+print("Random Number:", random.randint(1, 100))
+
+
+# 3. OOP - Classes and Objects
+
+class Student:
+    def display(self):
+        print("Student Name: Pravin")
+        print("Department: CSE")
+
+student = Student()
+student.display()
+
+
+# 4. OOP - Constructor and self
+
+class Employee:
+    def __init__(self, name, role):
+        self.name = name
+        self.role = role
+
+    def show_details(self):
+        print("Name:", self.name)
+        print("Role:", self.role)
+
+emp = Employee("Pravin", "AI Software Engineer")
+emp.show_details()
+
+
+# 5. Iterators
+
+numbers = [10, 20, 30, 40]
+
+my_iterator = iter(numbers)
+
+print(next(my_iterator))
+print(next(my_iterator))
+print(next(my_iterator))
+print(next(my_iterator))
+
+
+# 6. Generators
+
+def generate_numbers():
+    yield 1
+    yield 2
+    yield 3
+
+for number in generate_numbers():
+    print("Generated Number:", number)
+
+
+# 7. Decorators
+
+def my_decorator(function):
+    def wrapper():
+        print("Before Function Execution")
+        function()
+        print("After Function Execution")
+    return wrapper
+
+@my_decorator
+def welcome():
+    print("Welcome to Python Internship")
+
+welcome()

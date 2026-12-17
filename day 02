@@ -1,0 +1,75 @@
+print("My Second Day of Python Internship Practice")
+
+# 1. User Input and Type Conversion
+
+name = input("Enter your name: ")
+age = int(input("Enter your age: "))
+cgpa = float(input("Enter your CGPA: "))
+
+print("Name:", name)
+print("Age:", age)
+print("CGPA:", cgpa)
+
+
+# 2. For Loop
+
+for i in range(1, 6):
+    print("Number:", i)
+
+
+# 3. While Loop
+
+count = 1
+
+while count <= 5:
+    print("Count:", count)
+    count += 1
+
+
+# 4. Functions
+
+def student_details(name, course):
+    print("Student Name:", name)
+    print("Course:", course)
+
+student_details("Pravin", "Computer Science")
+
+
+# 5. List Comprehension
+
+numbers = [1, 2, 3, 4, 5]
+
+squares = [x * x for x in numbers]
+
+print("Numbers:", numbers)
+print("Squares:", squares)
+
+
+# 6. File Handling
+
+file = open("internship.txt", "w")
+file.write("Python Internship Practice")
+file.close()
+
+file = open("internship.txt", "r")
+print("File Content:", file.read())
+file.close()
+
+
+# 7. Exception Handling
+
+try:
+    number = int(input("Enter a number: "))
+    print("Number:", number)
+
+except ValueError:
+    print("Please enter a valid number")
+
+
+# 8. Modules and Libraries
+
+import math
+import random
+
+print("Square Root:", math.sqrt(25))
+print("Random Number:", random.randint(1, 100))
